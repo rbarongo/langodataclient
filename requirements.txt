@@ -1,0 +1,6 @@
+pandas 
+cryptography
+dotenv
+PyJWT
+oracledb
+requests
