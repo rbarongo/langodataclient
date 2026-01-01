@@ -4,3 +4,4 @@ dotenv
 PyJWT
 oracledb
 requests
+python-dotenv
